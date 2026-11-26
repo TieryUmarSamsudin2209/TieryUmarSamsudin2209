@@ -1,11 +1,11 @@
 # 👋 Hello Everyone..., I'm Tiery Umar Samsudin
-### 💻 Web & Mobile Apps Developer | PHP • JS • CSS • MySQL • Flutter • Express 🚀
+### 💻 Web & Mobile Apps Developer | PHP • JS • CSS • MySQL • Flutter • Express • Golang 🚀
 
 ---
 
 ## 👨‍💻 About Me
-- 🌱 Currently learning **Laravel**, **React**, and **Flutter**
-- 💼 Building web apps with **PHP, MySQL, JavaScript, Express.js**
+- 🌱 Currently learning **Laravel**, **React**, **Flutter**, and **Golang**
+- 💼 Building web apps with **PHP, MySQL, JavaScript, Express.js, Golang**
 - 📱 Developing mobile apps using **Flutter**
 - 🎯 Goal: Become a **Full-Stack Developer** (Web + Mobile)
 - ⚡ Fun fact: I debug more than I sleep 😆
