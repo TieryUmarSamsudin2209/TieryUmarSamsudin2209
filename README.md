@@ -25,6 +25,7 @@
 ![react](https://skillicons.dev/icons?i=react)
 ![tailwind](https://skillicons.dev/icons?i=tailwind)
 ![nodejs](https://skillicons.dev/icons?i=nodejs)
+![golang](https://skillicons.dev/icons?i=golang)
 
 ### 📱 Mobile Development
 ![flutter](https://skillicons.dev/icons?i=flutter)
